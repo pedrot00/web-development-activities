@@ -1,0 +1,33 @@
+
+<div class="rumbl-page">
+  <aside class="rumbl-sidebar">
+    <.link navigate={~p"/videos"} class="rumbl-logo">
+      Rumbl
+    </.link>
+  </aside>
+
+  <main class="rumbl-content">
+    <div class="video-details">
+      <h1><%= @video.title %></h1>
+
+      <p><strong>ID:</strong> <%= @video.id %></p>
+
+      <p><strong>Título:</strong> <%= @video.title %></p>
+
+      <p><strong>URL:</strong> <%= @video.url %></p>
+
+      <iframe
+        class="video-player"
+        src={@video.url}
+        title={@video.title}
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      >
+      </iframe>
+
+      <.link navigate={~p"/videos"} class="video-back">
+        Voltar para a lista
+      </.link>
+    </div>
+  </main>
+</div>
