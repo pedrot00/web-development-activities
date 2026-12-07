@@ -1,0 +1,23 @@
+#Atividade 7
+/Atividade 7/rumbl/deps/
+/Atividade 7/rumbl/_build/
+
+# Assets gerados pelo build
+/Atividade 7/rumbl/priv/static/assets/
+/Atividade 7/rumbl/priv/static/cache_manifest.json
+/Atividade 7/rumbl/assets/node_modules/
+
+# Arquivos temporários e de erro d
+/Atividade 7/rumbl/.fetch
+/Atividade 7/rumbl/erl_crash.dump
+/Atividade 7/rumbl/*.ez
+/Atividade 7/rumbl/rumbl-*.tar
+/Atividade 7/rumbl/tmp/
+/Atividade 7/rumbl/cover/
+/Atividade 7/rumbl/doc/
+/Atividade 7/rumbl/.elixir_ls/
+/Atividade 7/rumbl/.elixir-tools/
+
+# Arquivos do sistema/editor
+Thumbs.db
+.DS_Store
