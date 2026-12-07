@@ -1,10 +1,10 @@
 # Repositório para atividades da disciplina INF 321 - UFV
 
-- [Atividade 1 (inclui as Atividades 2 e 3)](#atividade-1-inclui-as-atividades-2-e-3)
-- [Atividade 4](#atividade-4)
-- [Atividade 5](#atividade-5)
-- [Atividade 6](#atividade-6)
-- [Atividade 7](#atividade-7)
+- [Atividade 1 (inclui as Atividades 2 e 3)](https://github.com/pedrot00/web-development-activities/tree/main/Atividade%201)
+- [Atividade 4](https://github.com/pedrot00/web-development-activities/tree/main/Atividade%204)
+- [Atividade 5](https://github.com/pedrot00/web-development-activities/tree/main/hello)
+- [Atividade 6](https://github.com/pedrot00/web-development-activities/tree/main/Atividade%206/rumbl)
+- [Atividade 7](https://github.com/pedrot00/web-development-activities/tree/main/Atividade%207/rumbl)
 
 ---
 
