@@ -1,0 +1,22 @@
+<Layouts.app flash={@flash}>
+  <h1>Listing Users</h1>
+
+  <table>
+    <tr :for={user <- @users}>
+      <td><.user user={user} /></td>
+      <td><.link navigate={~p"/users/#{user.id}"}>View</.link></td>
+      <td><.link href={~p"/users/#{user.id}/edit"}>Edit</.link></td>
+      <td>
+        <.link
+          href={~p"/users/#{user.id}"}
+          method="delete"
+          data-confirm={"Tem certeza que deseja deletar #{user.name}?"}
+        >
+          Delete
+        </.link>
+      </td>
+    </tr>
+  </table>
+
+  <p><.link navigate={~p"/users/new"}>New User</.link></p>
+</Layouts.app>

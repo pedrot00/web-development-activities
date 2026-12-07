@@ -1,0 +1,10 @@
+<Layouts.app flash={@flash}>
+  <h1>Showing User</h1>
+
+  <.user user={@user} />
+
+  <p>
+    <.link href={~p"/users/#{@user.id}/edit"}>Edit</.link>
+    <.link navigate={~p"/users"}>Back</.link>
+  </p>
+</Layouts.app>
